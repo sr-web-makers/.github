@@ -1,22 +1,24 @@
 # SR Web Makers
 
-**Web, app and e-commerce development studio in Gurugram, India.**
+**A software development company in Gurugram, India.**
 
-We design, build and run websites, online stores and business software.
+We design, build and support web and app solutions, e-commerce platforms, and AI and automation systems that help growing businesses work faster.
 
 [Website](https://srwebmakers.com) | [Products](https://srwebmakers.com/products) | [dev@srwebmakers.com](mailto:dev@srwebmakers.com)
 
 ---
 
-## What we build
+## What we do
 
-**Websites and web apps:** fast, responsive sites and custom admin panels built with React and Node.js.
+**Web and app development:** fast, responsive websites, web applications and custom admin panels built with React and Node.js.
 
 **E-commerce:** Shopify, WooCommerce and custom MERN stores, including migrations from WordPress.
 
-**Business software:** invoicing, digital cards, dashboards and automation tailored to how a business works.
+**AI and automation:** AI-powered tools, workflow automation and integrations that remove repetitive work and connect your systems.
 
-**Maintenance:** hosting, deployment, security updates and ongoing support.
+**Business software:** invoicing, digital cards, dashboards and internal tools tailored to how a business works.
+
+**Support and maintenance:** hosting, deployment, security updates and ongoing support.
 
 ## Our products
 
@@ -24,9 +26,9 @@ We design, build and run websites, online stores and business software.
 
 [**SR Invoice**](https://srwebmakers.com/products/invoice-management-system): invoice and business management system for GST-ready billing.
 
-## Tech we work with
+## Technology
 
-React, Vite, Tailwind CSS, Node.js, Express, PHP, MySQL, Shopify, WordPress, WooCommerce, Nginx, Linux.
+React, Vite, Tailwind CSS, Node.js, Express, PHP, MySQL, Shopify, WordPress, WooCommerce, AI and automation, Nginx, Linux.
 
 ## Work with us
 
